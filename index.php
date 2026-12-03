@@ -47,7 +47,7 @@
       <div class="row align-items-center">
         <div class="col-lg-6 hero-content">
           <h1 class="hero-title display-4">Hi, I'm Amy, a qualified maths teacher and tutor</h1>
-          <p class="hero-subtitle fs-5">My small team of experienced teachers and I take the time to get to know your child, understand how they learn best, and plan lessons they'll enjoy and make real progress in. <strong>A Level, GCSE, KS3 and Year 6.</strong></p>
+          <p class="hero-subtitle fs-5">My small team of teachers and I tutor Year 6, KS3, GCSE and A Level maths online, with lessons planned specifically for your child's needs.</p>
 
           <div class="d-flex flex-column align-items-start gap-2 mt-4">
             <a href="https://wa.me/447470932888?text=Hi%20Amy%2C%20I%27d%20like%20to%20enquire%20about%20tutoring%20for%20my%20child"
@@ -94,22 +94,17 @@
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-7 mb-5 mb-lg-0">
-          <h2 class="mb-4">Every child needs something different from tutoring</h2>
-          <p class="text-dark mb-5">Your child may need a Grade 4 at GCSE and needs their confidence building to get there. Or perhaps your confident child is now worrying about getting the A they need at A Level. Or perhaps your Year 6 child is falling behind and you want them to feel confident and secure entering secondary school. That's why <strong>no two lessons I teach are the same</strong>: each one is planned around the child and what they need. You can read how my tutors and I work at each level on the <a href="/gcse">GCSE</a> and <a href="/a-level">A Level</a> pages.</p>
-
-          <h3 class="mb-4">My approach to maths tutoring</h3>
-          <p class="text-dark mb-4">I believe if we can help a child feel capable and curious, they will learn more than a child who is being pushed, and that the grades follow from that.</p>
-          <p class="text-dark mb-4">What differentiates us here at Maths Tutoring with Amy is the unique blend of the high standard we have for teaching maths correctly with warm, student-centred sessions.</p>
-          <p class="text-dark mb-4"><strong>We are invested in your child's success.</strong> We don't just teach and leave. We keep in contact between sessions, set them work to do and take an interest in them beyond what they are learning in our classes.</p>
-          <p class="text-dark mb-5"><strong>Working together, not lecturing.</strong> Every session is interactive, with your child writing live on screen. Often they will be working, writing and talking more than I do, which makes the 55 minutes more fun, helps with long term memory and gets in a tremendous amount of practice.</p>
-
-          <h3 class="mb-4">What changes after a few sessions</h3>
-          <p class="text-dark mb-0">The feedback I hear most is that <strong>their motivation for maths comes back</strong>. They often start working harder at school too, and their confidence improves hugely.</p>
+          <h2 class="mb-4">How I teach</h2>
+          <p class="text-dark mb-4">My teaching style is warm and interactive. Lessons are always designed to push your child to the best they can be, but in a gentle way that makes them feel good at the end of every session.</p>
+          <p class="text-dark mb-4">We don't just teach and leave: we are invested in your child's success, and we keep in contact between sessions.</p>
+          <p class="text-dark mb-0">After just a few lessons, the feedback I hear most is that <span class="highlight">their motivation for maths comes back</span> and they start to feel more confident again.</p>
         </div>
 
         <div class="col-lg-5">
           <img src="./assets/images/amy-at-desk-wearing-skirt-2026.jpg" alt="Amy at her home desk, planning a maths lesson"
                class="img-fluid photo-frame" width="1400" height="1579" loading="lazy">
+          <p class="text-dark mt-4 mb-1">"If we can make a child feel capable and curious, they will do far better than one who is being pushed."</p>
+          <p class="testimonial-attribution mb-0">Amy</p>
         </div>
       </div>
     </div>
@@ -135,16 +130,9 @@
         </div>
 
         <div class="col-lg-7 ps-lg-5">
-          <h2 class="mb-4">Why parents choose me and my tutors</h2>
-          <p class="text-dark mb-4">Choosing the right tutor for your child matters, and my tutors and I hold ourselves to a high standard in everything we do.</p>
-
-          <p class="text-dark mb-4"><strong>Experts in the subject.</strong> Every tutor on my team is a qualified, experienced teacher, not just someone who is good at maths. I choose each one myself, and I only take on people I would be happy to have teaching my own child. They go through the same safeguarding checks a school would carry out before they teach anyone.</p>
-          <figure class="mb-4" style="border-left: 3px solid var(--accent-light); padding-left: 1rem;">
-            <blockquote class="mb-1" style="font-size: 0.95rem; line-height: 1.55; color: var(--accent-dark);">"Maths Tutoring with Amy is professional, efficient, friendly, fantastic quality, and the tutors are passionate about Maths and helping children succeed!! Amazing!"</blockquote>
-            <figcaption class="testimonial-attribution" style="font-size: 0.85rem;">Holly, A Level Parent, B to A*</figcaption>
-          </figure>
-          <p class="text-dark mb-4"><strong>Interactive lessons.</strong> Your child will not sit and listen for long. Every lesson runs on a shared whiteboard, so they are actively involved and their tutor can see their working as they write it.</p>
-          <p class="text-dark mb-0"><strong>Genuinely lovely people.</strong> This is the one I would rather you saw for yourself. My tutors and I are warm, encouraging and easy to talk to, and for a lot of children that first lesson is the spark that brings their motivation back.</p>
+          <h2 class="mb-4">The tutors</h2>
+          <p class="text-dark mb-4">Every tutor on my team is a qualified, experienced teacher. I choose each one carefully, so you can trust they have the experience and the skills to give your child the quality of tutoring they deserve.</p>
+          <p class="text-dark mb-0">They are also warm, encouraging and easy to talk to, which matters just as much as the maths. You can <a href="/meet-the-tutors">meet the tutors</a> here.</p>
         </div>
       </div>
     </div>
@@ -153,51 +141,27 @@
   <!-- ================================================ 5. RESULTS / TESTIMONIALS (editorial, card-free) -->
   <section class="section section-alt">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-7 mb-5 mb-lg-0">
-          <h2 class="mb-4">Hear from the families I work with</h2>
-          <p class="text-dark mb-4">Real results from parents and students across the UK.</p>
+      <h2 class="mb-5 text-center">What parents say</h2>
 
-          <div class="testimonial-block">
-            <p class="result-headline">A love of maths she never had before</p>
-            <p class="exam-boards-line">GCSE Maths</p>
-            <p class="testimonial-quote">"Amy has even helped ignite a love for maths, something our daughter never had before. We have seen fantastic progress in a very short period of time."</p>
-            <p class="testimonial-attribution">Sian, GCSE Parent</p>
-          </div>
-
-          <hr class="testimonial-rule">
-
-          <div class="testimonial-block">
-            <p class="result-headline">Grade A* and on to a maths degree</p>
-            <p class="exam-boards-line">A Level Maths</p>
-            <p class="testimonial-quote">"Despite a weak background in maths at GCSE, Amy's methodical teaching and simplified explanations helped me achieve an A* at A Level. Her lessons were so well-planned and thorough that I went on to study a Mathematics degree at University. I never hesitated to ask questions because her explanations always made things clear."</p>
-            <p class="testimonial-attribution">Ethan, Former A Level Student</p>
-          </div>
-
-          <hr class="testimonial-rule">
-
-          <div class="testimonial-block">
-            <p class="result-headline">Now looks forward to every lesson</p>
-            <p class="exam-boards-line">KS3 Maths &middot; Year 8</p>
-            <p class="testimonial-quote">"My son was not happy about having a tutor at first, but he now looks forward to his lessons. He always comes away from the lesson on a high. Amy is great at getting him engaged at a level he understands, and the confidence he has now gained is wonderful."</p>
-            <p class="testimonial-attribution">Emma, Year 8 Parent</p>
-          </div>
-
-          <div class="mt-4">
-            <a href="https://wa.me/447470932888?text=Hi%20Amy%2C%20I%27d%20like%20to%20enquire%20about%20tutoring%20for%20my%20child"
-               class="btn-whatsapp-cta">
-              <i class="fab fa-whatsapp fs-5"></i> Message me on WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <div class="col-lg-5 ps-lg-5">
-          <img src="./assets/images/testimonials/google-review-kr.png" alt="5-star Google review from Katy Reeve praising Amy's clear, structured resources" class="img-fluid photo-frame mb-4" width="815" height="193" loading="lazy" />
-          <img src="./assets/images/testimonials/google-review-ha.png" alt="5-star Google review from Helen Arb praising Amy's patient, well-structured A Level lessons" class="img-fluid photo-frame mb-4" width="811" height="316" loading="lazy" />
-          <img src="./assets/images/testimonials/google-review-sp.png" alt="5-star Google review from Shayne Parker recommending Amy for GCSE and home-schooled tutoring" class="img-fluid photo-frame mb-3" width="805" height="198" loading="lazy" />
-          <p class="google-reviews-line"><a href="https://share.google/PiqQQ8HetL8ChASgP" target="_blank" rel="noopener">More five-star reviews on Google</a></p>
-        </div>
+      <div class="row g-4 align-items-start justify-content-center review-row">
+        <figure class="col-md-4 mb-0 review-col">
+          <p class="result-headline">From a B to an A* at A Level</p>
+          <blockquote class="testimonial-quote">"Amy helped my daughter <span class="highlight">increase her A level grade from a B to an A*</span>, and boosted her confidence and knowledge tremendously. ... Maths Tutoring with Amy is <strong>professional, efficient, friendly, fantastic quality</strong>."</blockquote>
+          <figcaption class="testimonial-attribution">Holly, A Level Parent, Google review</figcaption>
+        </figure>
+        <figure class="col-md-4 mb-0 review-col">
+          <p class="result-headline">My son genuinely enjoys his lessons</p>
+          <blockquote class="testimonial-quote">"She has a wonderful way of explaining things clearly and <span class="highlight">breaking down difficult topics into manageable, easy-to-understand steps</span>. She makes learning enjoyable and helps him feel <strong>much more confident</strong> as he prepares for his GCSE exams."</blockquote>
+          <figcaption class="testimonial-attribution">Luba, GCSE Parent</figcaption>
+        </figure>
+        <figure class="col-md-4 mb-0 review-col">
+          <p class="result-headline">From a Grade E to a Grade C at GCSE</p>
+          <blockquote class="testimonial-quote">"Remarkably, she has even <span class="highlight">helped ignite a love for maths, something our daughter never had before</span>. ... Thanks to Amy, we've seen fantastic progress in maths in a short period of time. <strong>Our only regret is not finding her sooner.</strong>"</blockquote>
+          <figcaption class="testimonial-attribution">Sian, GCSE Parent, Google review</figcaption>
+        </figure>
       </div>
+
+      <p class="google-reviews-line text-center mt-4 mb-0"><a href="https://share.google/PiqQQ8HetL8ChASgP" target="_blank" rel="noopener">Read the full reviews on Google</a></p>
     </div>
   </section>
 
@@ -211,12 +175,10 @@
         </div>
 
         <div class="col-lg-7 ps-lg-5">
-          <h2 class="mb-4">Beyond just a video call: a digital classroom</h2>
-          <p class="text-dark mb-4">Lessons take place on <strong>Pencil Spaces</strong>, a professional interactive platform designed specifically for education. Unlike Zoom or Skype, this is a shared workspace where your child becomes an active participant rather than just a listener.</p>
-
-          <p class="text-dark mb-4"><strong>Live collaboration:</strong> A shared whiteboard where I see your child's workings in real time to catch mistakes early.</p>
-          <p class="text-dark mb-4"><strong>Permanent workbooks:</strong> All notes, drawings and homework stay saved in their personal digital board for easy revision.</p>
-          <p class="text-dark mb-0"><strong>Feedback on every homework:</strong> Success is a result of what happens outside the classroom too. Weekly homework with personalised feedback (video, audio or written), all in one place.</p>
+          <h2 class="mb-4">Online lessons</h2>
+          <p class="text-dark mb-4">Lessons run on Pencil Spaces, a shared whiteboard where I can see your child's working as they write it.</p>
+          <p class="text-dark mb-4">Their notes and homework stay saved in one place for revision, and I give feedback on every piece of homework.</p>
+          <p class="text-dark mb-0">Students love the platform, and find it so easy to access previous lesson material and homework.</p>
         </div>
       </div>
     </div>
@@ -227,8 +189,8 @@
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-7 mb-5 mb-lg-0">
-          <h2 class="mb-4">It has to be the right fit</h2>
-          <p class="text-dark mb-4">I can't stress how important it is that you choose a tutor your child gets on with and learns from. This is why I always suggest <a href="/one-off-lesson">booking a one-off lesson first</a>, so you can see how my tutors and I teach and make sure there is a good fit between tutor and student before you commit to anything more. That fit matters more than almost anything else, and I only want parents who feel completely happy and confident with the tutor they choose.</p>
+          <h2 class="mb-4">Finding the right fit</h2>
+          <p class="text-dark mb-4"><span class="highlight">The most important thing is that your child gets on with their tutor.</span> I always suggest booking a one-off lesson first, so you can see how we teach before you commit to anything more.</p>
 
           <div class="d-flex flex-column align-items-start gap-2">
             <a href="https://wa.me/447470932888?text=Hi%20Amy%2C%20I%27d%20like%20to%20enquire%20about%20tutoring%20for%20my%20child"
@@ -237,13 +199,22 @@
             </a>
             <a href="/contact" class="quiet-link">Or book a free video call</a>
           </div>
-
-          <p class="mt-4 mb-0" style="color: var(--ink-soft); font-size: 0.95rem;">Practical questions about lessons, setting up and payments are answered in the <a href="/faq">frequently asked questions</a>. There are also small groups running this year: the <a href="/year-7-accelerator">Year 7 Accelerator</a>, the <a href="/gcse-foundation-group">Year 11 GCSE Foundation group</a>, the <a href="/year-12-a-level-group">Year 12 A Level group</a> and the <a href="/recovery">Year 12 A Level Recovery programme</a>.</p>
         </div>
 
         <div class="col-lg-5">
           <img src="./assets/images/amy-brown-top.webp" alt="Amy, online maths tutor"
                class="img-fluid photo-frame" width="1400" height="1859" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ 8. SMALL GROUPS AND FAQ -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <p class="text-dark mb-0">Questions about lessons or payments are answered in the <a href="/faq">FAQ</a>. I also run small groups: the <a href="/year-7-accelerator">Year 7 Accelerator</a>, the <a href="/gcse-foundation-group">Year 11 GCSE Foundation group</a>, the <a href="/year-12-a-level-group">Year 12 A Level group</a> and the <a href="/recovery">Year 12 A Level Recovery programme</a>.</p>
         </div>
       </div>
     </div>

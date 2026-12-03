@@ -703,6 +703,37 @@ body.home .section h2 {
   margin: 0;
 }
 
+/* Reviews set three across on the homepage: headline a size down so three
+   columns of Fraunces do not shout. */
+.review-col .result-headline {
+  font-size: 1.5rem;
+}
+
+/* On phones the three reviews become a swipeable row: native horizontal
+   scroll with snap points, no JavaScript, no autoplay, no arrows. Each review
+   takes most of the width so the edge of the next one shows, which is the
+   cue to swipe. */
+@media (max-width: 767.98px) {
+  .review-row {
+    flex-wrap: nowrap;
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.5rem;
+  }
+
+  .review-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .review-row > .review-col {
+    flex: 0 0 85%;
+    max-width: 85%;
+    scroll-snap-align: start;
+  }
+}
 /* Quiet link under the review screenshots */
 .google-reviews-line {
   font-size: 0.9rem;
@@ -726,6 +757,17 @@ body.home .section h2 {
   border-top: 1px solid var(--accent-light);
   margin: 2.5rem 0;
   opacity: 1;
+}
+
+/* Highlight for one important phrase. Ink text stays ink; only a soft wash
+   of the logo's light blue sits behind the full height of the text.
+   One phrase per section at most, about three per page. */
+.highlight {
+  background: rgba(125, 177, 255, 0.35);
+  padding: 0.05em 0.2em;
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* One parent's words given a section of their own: centred, Fraunces a size

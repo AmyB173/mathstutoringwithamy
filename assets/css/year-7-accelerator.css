@@ -1,0 +1,400 @@
+/* Year 7 Accelerator landing page only (year-7-accelerator.php).
+   Built as a conversion landing page to match the social posts, so it opens and
+   closes on a deep blue band. Loaded after style-new.css.
+
+   Hierarchy, top down:
+   hero h1 56-64px > section h2 44px = stats 44px > featured quote 36px >
+   other quotes 26px = pull line 28px > item headings 18-24px Inter > body 17px.
+   The hero title must stay the single biggest thing on the page. Pushing the h2s,
+   stats and quotes up to near-h1 size was tried and flattened the page: when five
+   kinds of element are all big, none of them reads as big. Contrast comes from
+   keeping the small things small as much as from making the big things big. */
+
+/* Item headings inside this page: Inter, not the site's 2rem Fraunces h3 */
+.y7-gets h3,
+.y7-step h3,
+.y7-fit h3 {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+
+/* ======================================================= HERO */
+
+/* Short light-blue rule under the title, echoing the social posts */
+.title-rule {
+  width: min(420px, 80%);
+  height: 4px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--accent-light);
+  opacity: 1;
+  margin: 0 0 1.5rem;
+}
+
+.hero-facts {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* The deep blue of the social posts as a ground, white type */
+.hero-blue {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.hero-blue h1,
+.hero-blue h2,
+.hero-blue p,
+.hero-blue .hero-facts {
+  color: #ffffff;
+}
+
+.hero-kicker {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  font-size: 1.625rem;
+  margin-bottom: 1rem;
+}
+
+.hero-lead {
+  font-size: 1.375rem;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
+/* White button for the blue ground: ink label, flat colour change on hover */
+.btn-cta-white {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  color: var(--ink) !important;
+  border-radius: var(--radius-control);
+  padding: 16px 32px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cta-white:hover {
+  background: var(--surface-alt);
+}
+
+.link-on-blue {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link-on-blue:hover {
+  color: var(--accent-light);
+}
+
+.y7-reassure {
+  font-size: 0.95rem;
+  margin: 0.85rem 0 0;
+  opacity: 0.9;
+}
+
+/* ======================================================= SHARED */
+
+.y7-h2 {
+  font-size: 2.75rem;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+.y7-section-head {
+  text-align: center;
+}
+
+.y7-text-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.y7-text-link:hover {
+  color: var(--accent-dark);
+}
+
+/* ======================================================= NUMBERS STRIP */
+
+.y7-stats {
+  padding: 3.5rem 0;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(26, 26, 46, 0.08);
+}
+
+.y7-stat {
+  text-align: center;
+  padding: 0.5rem 1rem;
+}
+
+.y7-stat-num {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 2.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+  white-space: nowrap;
+}
+
+.y7-stat-label {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+/* ======================================================= SQUARED PAPER (trial) */
+
+/* TRIAL, December 2026, this page only: the pale --surface-alt tint is replaced
+   by squared paper, like a maths exercise book. The grey sections go white and
+   the quote bands carry a faint grid in the logo's light blue, so the page
+   alternates plain / squared. The blue hero gets the same grid in white at a
+   whisper. If this is kept, it becomes site-wide and CLAUDE.md's list of
+   --accent-light uses gains the grid. The lines must stay barely there: if the
+   grid is noticed before the words on it, it is too strong.
+
+   Second trial on top: the plain sections between the squared bands carry a pale
+   second-hue ground (--y7-tint), so the page alternates tint / squared white
+   rather than white / squared white. Background only: never tinted text,
+   buttons, links or headings, which stay ink and deep blue. This breaks the "no
+   second hue" rule in CLAUDE.md on purpose, as a trial; if kept, the rule needs
+   rewriting. Tried so far: pale teal #e4f4ef (rejected, did not work).
+   Now trying lilac, which sits next to the blue on the colour wheel. */
+:root {
+  --y7-tint: #eeeafb;
+}
+
+.section-alt {
+  background: var(--y7-tint);
+}
+
+.y7-grid {
+  --y7-grid-size: 24px;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(125, 177, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 177, 255, 0.22) 1px, transparent 1px);
+  background-size: var(--y7-grid-size) var(--y7-grid-size);
+  background-position: center top;
+  border-top: 1px solid rgba(125, 177, 255, 0.35);
+  border-bottom: 1px solid rgba(125, 177, 255, 0.35);
+}
+
+.hero-blue.y7-grid-on-blue {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: center top;
+}
+
+/* ======================================================= PROOF */
+
+/* Parent quotes woven between the sections on their own white band, so the proof
+   reads as part of the story rather than filed at the end. One is featured and
+   set large; the others are deliberately smaller, so the bands do not all repeat
+   at the same weight. */
+.y7-proof {
+  padding: 4rem 0;
+  background-color: #ffffff;
+}
+
+.y7-proof .quote-band {
+  max-width: 40rem;
+}
+
+.y7-proof .quote-band blockquote {
+  font-size: 1.625rem;
+  line-height: 1.4;
+}
+
+.y7-proof-feature {
+  padding: 5.5rem 0;
+}
+
+.y7-proof-feature .quote-band {
+  max-width: 46rem;
+}
+
+.y7-proof-feature .quote-band blockquote {
+  font-size: 2.25rem;
+  line-height: 1.3;
+}
+
+.y7-proof figcaption {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* ======================================================= BEFORE / AFTER */
+
+/* "Now" is set small and quiet, "After a term" large in ink, so the eye moves
+   across to the outcome. Scale only: no colour, no panel. */
+.y7-now h3 {
+  font-size: 1.125rem;
+  color: var(--ink-soft);
+}
+
+.y7-now .check-list li {
+  font-size: 1.0625rem;
+  color: var(--ink-soft);
+}
+
+.y7-now .check-list i {
+  font-size: 18px;
+}
+
+.y7-later h3 {
+  font-size: 1.5rem;
+}
+
+.y7-later .check-list li {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.y7-fit h3 {
+  margin-bottom: 1rem;
+}
+
+/* ======================================================= WHAT THEY GET */
+
+.y7-gets h3 {
+  font-size: 1.375rem;
+}
+
+.y7-gets p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+/* Stacked items with a hairline between them, the same separator as the check
+   lists, so the column reads as one list rather than four loose paragraphs */
+.y7-gets-item {
+  padding: 1.1rem 0;
+  border-top: 1px solid rgba(26, 26, 46, 0.12);
+}
+
+.y7-gets-item:last-child {
+  padding-bottom: 0;
+}
+
+/* ======================================================= HOW IT WORKS */
+
+.y7-step {
+  text-align: center;
+}
+
+/* Plain ink numeral, no fill: the steps read in order without decoration */
+.y7-step-num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+
+.y7-step p {
+  color: var(--ink-soft);
+  margin: 0 auto;
+  max-width: 18rem;
+}
+
+/* ======================================================= CLOSING CTA */
+
+.y7-cta-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  border: 3px solid var(--accent-light);
+  margin-bottom: 1.5rem;
+}
+
+.price-line {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.price-line span {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+/* ======================================================= TABLET */
+
+/* Four stats share a row from 768px up, so the numbers need to come down before
+   the columns get narrow, or "12 years" and "55 min" spill out. */
+@media (max-width: 1199px) {
+  .y7-stat-num {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .y7-stat-num {
+    font-size: 1.875rem;
+  }
+}
+
+/* ======================================================= MOBILE */
+
+@media (max-width: 767px) {
+  .y7-h2 {
+    font-size: 2rem;
+  }
+
+  .hero-kicker {
+    font-size: 1.25rem;
+  }
+
+  .price-line {
+    font-size: 2.5rem;
+  }
+
+  .y7-stat-num {
+    font-size: 2rem;
+  }
+
+  .y7-proof,
+  .y7-proof-feature {
+    padding: 3.5rem 0;
+  }
+
+  .y7-proof .quote-band blockquote {
+    font-size: 1.3125rem;
+  }
+
+  .y7-proof-feature .quote-band blockquote {
+    font-size: 1.625rem;
+  }
+
+  .y7-later .check-list li {
+    font-size: 1.1875rem;
+  }
+}

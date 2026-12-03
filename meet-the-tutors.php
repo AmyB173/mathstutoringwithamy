@@ -42,7 +42,7 @@
       <div class="row">
         <div class="col-lg-8">
           <h1 class="mb-4">Meet the tutors</h1>
-          <p class="text-dark mb-0">We offer high quality, friendly and welcoming tutoring from a small team of highly experienced maths teachers. Every tutor is vetted rigorously by me and holds a DBS check, and I match each student to the tutor I think will suit them best. You can read more about what guides us in <a href="/framework-values">our values</a>.</p>
+          <p class="text-dark mb-0">We offer high quality, friendly and welcoming tutoring from a small team of highly experienced maths teachers. Every tutor is vetted rigorously by me and holds a DBS check, with the same safeguarding checks a school would carry out, and I match each student to the tutor I think will suit them best. You can read more about what guides us in <a href="/framework-values">our values</a>.</p>
         </div>
       </div>
     </div>

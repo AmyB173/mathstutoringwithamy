@@ -176,27 +176,26 @@ $waLink = 'https://wa.me/447470932888?text=Hi%20Amy%2C%20I%27d%20like%20to%20fin
             <div class="row">
                 <div class="col-lg-8">
                     <h2 class="mb-4">How to join</h2>
-                    <p>Message me and tell me a little about your child. We will have a quick chat, and I will tell you honestly whether the group suits them.</p>
-                    <p class="mb-0">Lessons are 55 minutes at 6pm on Thursdays. Your child can join part way through a half term and pay pro-rata, and if they miss a lesson, they get the recording.</p>
+                    <p><span class="highlight">Message me using the button below and tell me a little about your child.</span> We will have a quick chat, and I will tell you honestly whether the group suits them.</p>
+                    <p><strong>The cost is &pound;<?php echo $sessionPrice; ?> per 55-minute lesson, billed per half term.</strong></p>
+                    <p class="mb-0">Lessons are at 6pm on Thursdays. Your child can join part way through a half term and pay pro-rata, and if they miss a lesson, they get the recording.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 9. Price and sign-up: blue closing band, mirrors the hero -->
+    <!-- 8. Sign-up: blue closing band, mirrors the hero -->
     <section id="signup" class="section hero-blue">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-7 text-center">
-                    <h2 class="y7-h2 mb-3">Ask about a place</h2>
-                    <p class="price-line">&pound;<?php echo $sessionPrice; ?> <span>per 55-minute lesson</span></p>
-                    <p class="mb-4">Billed per half term.</p>
+                    <h2 class="y7-h2 mb-4">Ask about a place</h2>
 
-                    <a href="<?php echo $waLink; ?>" target="_blank" rel="noopener" class="btn-cta-white">
+                    <a href="<?php echo $waLink; ?>" target="_blank" rel="noopener" class="btn-cta-white btn-whatsapp-green">
                         <i class="fab fa-whatsapp" style="font-size: 1.25rem;"></i>
                         Message me on WhatsApp
                     </a>
-                    <p class="mt-3 mb-0"><a href="/contact" class="link-on-blue">Or book a free video call</a></p>
+                    <p class="mt-3 mb-0">Or email me on <a href="mailto:amy@mathstutoringwithamy.co.uk" class="link-on-blue">amy@mathstutoringwithamy.co.uk</a> or <a href="/contact" class="link-on-blue">book a free video call</a></p>
                 </div>
             </div>
         </div>

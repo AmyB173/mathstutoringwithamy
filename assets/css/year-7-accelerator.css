@@ -87,6 +87,16 @@
   background: var(--surface-alt);
 }
 
+/* WhatsApp green variant for the message button. Ink label, because white on
+   this green is only about 2:1; flat colour change on hover */
+.btn-cta-white.btn-whatsapp-green {
+  background: #25d366;
+}
+
+.btn-cta-white.btn-whatsapp-green:hover {
+  background: #1ebe5a;
+}
+
 .link-on-blue {
   color: #ffffff;
   font-weight: 600;
